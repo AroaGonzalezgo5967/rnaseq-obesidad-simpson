@@ -1,0 +1,11 @@
+name: rnaseq-cli
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - fastqc
+  - multiqc
+  - fastp
+  - salmon
+  - bowtie2
+  - samtools
