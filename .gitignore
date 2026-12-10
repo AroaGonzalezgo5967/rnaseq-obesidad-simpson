@@ -1,0 +1,18 @@
+# Datos del curso: no se suben, cada uno los copia del zip
+data/raw/*
+data/processed/*
+data/reference/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/reference/.gitkeep
+
+# Ficheros grandes o que se regeneran
+*.bam
+*.bai
+*.fastq.gz
+
+# R y sistema
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
