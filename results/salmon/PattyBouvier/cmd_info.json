@@ -1,0 +1,14 @@
+{
+  "salmon_version": "2.13.0",
+  "index": "data/reference/salmon_index",
+  "libType": "U",
+  "output": "results/salmon/PattyBouvier",
+  "mates1": [],
+  "mates2": [],
+  "unmatedReads": [
+    "data/processed/PattyBouvier_R1.fastq.gz",
+    "data/processed/PattyBouvier_R2.fastq.gz"
+  ],
+  "threads": 4,
+  "sketch": false
+}

@@ -1,0 +1,14 @@
+{
+  "salmon_version": "2.13.0",
+  "index": "data/reference/salmon_index",
+  "libType": "U",
+  "output": "results/salmon/HomerSimpson",
+  "mates1": [],
+  "mates2": [],
+  "unmatedReads": [
+    "data/processed/HomerSimpson_R1.fastq.gz",
+    "data/processed/HomerSimpson_R2.fastq.gz"
+  ],
+  "threads": 4,
+  "sketch": false
+}
