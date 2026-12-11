@@ -1,0 +1,6 @@
+FastQC v0.13.0
+multiqc, version 1.35
+fastp 1.4.0
+salmon 2.13.0
+/home/vboxuser/miniconda3/envs/rnaseq-cli/bin/bowtie2-align-s-v256 version 2.5.5
+samtools 1.25
