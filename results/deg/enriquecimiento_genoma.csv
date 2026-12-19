@@ -1,0 +1,11 @@
+"source","term_id","term_name","p_value","intersection_size"
+"GO:BP","GO:0060259","regulation of feeding behavior",0.000710544091418653,2
+"GO:BP","GO:0046850","regulation of bone remodeling",0.00290138837329284,2
+"GO:BP","GO:0050795","regulation of behavior",0.0062243662408274,2
+"GO:BP","GO:0034103","regulation of tissue remodeling",0.00657253284562255,2
+"GO:BP","GO:0046849","bone remodeling",0.00927496887331813,2
+"GO:BP","GO:0007631","feeding behavior",0.0119608255388807,2
+"GO:BP","GO:0048771","tissue remodeling",0.0373106702403934,2
+"GO:MF","GO:0038021","leptin receptor activity",0.0499852043795272,1
+"KEGG","KEGG:04081","Hormone signaling",0.016767991814816,2
+"KEGG","KEGG:04080","Neuroactive ligand-receptor interaction",0.0480523595440713,2
