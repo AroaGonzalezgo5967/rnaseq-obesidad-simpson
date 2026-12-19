@@ -375,6 +375,7 @@ if (!is.null(enriquecimiento_genoma)) {
     labs(title = "Enriquecimiento funcional de los 8 genes diferenciales",
          subtitle = "g:Profiler (GO, KEGG y Reactome); fondo: genoma humano",
          x = "-log10(p ajustado)", y = NULL, size = "N.º de genes") +
-    theme_bw(base_size = 14)
-  ggsave("results/figures/fig_enriquecimiento.png", p_enr, width = 10, height = 5, dpi = 300)
+    scale_size_continuous(range = c(3, 7), breaks = c(2, 3)) +
+    theme_bw(base_size = 14) + theme(plot.title.position = "plot")
+  ggsave("results/figures/fig_enriquecimiento.png", p_enr, width = 12, height = 5, dpi = 300)
 }
