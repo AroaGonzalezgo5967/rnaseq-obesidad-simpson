@@ -1,11 +1,7 @@
 "source","term_id","term_name","p_value","intersection_size"
-"GO:BP","GO:0060259","regulation of feeding behavior",0.000710544091418653,2
-"GO:BP","GO:0046850","regulation of bone remodeling",0.00290138837329284,2
-"GO:BP","GO:0050795","regulation of behavior",0.0062243662408274,2
-"GO:BP","GO:0034103","regulation of tissue remodeling",0.00657253284562255,2
-"GO:BP","GO:0046849","bone remodeling",0.00927496887331813,2
-"GO:BP","GO:0007631","feeding behavior",0.0119608255388807,2
-"GO:BP","GO:0048771","tissue remodeling",0.0373106702403934,2
-"GO:MF","GO:0038021","leptin receptor activity",0.0499852043795272,1
-"KEGG","KEGG:04081","Hormone signaling",0.016767991814816,2
-"KEGG","KEGG:04080","Neuroactive ligand-receptor interaction",0.0480523595440713,2
+"GO:BP","GO:1990680","response to melanocyte-stimulating hormone",0.000397828791396412,2
+"GO:BP","GO:0060259","regulation of feeding behavior",0.0396162426287053,2
+"KEGG","KEGG:04081","Hormone signaling",0.00325583554042958,3
+"KEGG","KEGG:04080","Neuroactive ligand-receptor interaction",0.0156314725585271,3
+"KEGG","KEGG:04920","Adipocytokine signaling pathway",0.02056420273176,2
+"REAC","REAC:R-HSA-209952","Peptide hormone biosynthesis",0.00506169008755892,2

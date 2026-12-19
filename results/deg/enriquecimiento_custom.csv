@@ -1,121 +1,280 @@
 "source","term_id","term_name","p_value","intersection_size","significant"
+"GO:BP","GO:0000209","protein polyubiquitination",1,1,FALSE
+"GO:BP","GO:0000278","mitotic cell cycle",1,1,FALSE
+"GO:BP","GO:0000280","nuclear division",1,2,FALSE
+"GO:BP","GO:0001101","response to acid chemical",1,1,FALSE
 "GO:BP","GO:0001501","skeletal system development",1,1,FALSE
 "GO:BP","GO:0001525","angiogenesis",1,1,FALSE
 "GO:BP","GO:0001568","blood vessel development",1,1,FALSE
-"GO:BP","GO:0001659","temperature homeostasis",1,1,FALSE
+"GO:BP","GO:0001657","ureteric bud development",1,1,FALSE
+"GO:BP","GO:0001659","temperature homeostasis",1,2,FALSE
 "GO:BP","GO:0001775","cell activation",1,1,FALSE
+"GO:BP","GO:0001816","cytokine production",1,1,FALSE
+"GO:BP","GO:0001817","regulation of cytokine production",1,1,FALSE
+"GO:BP","GO:0001818","negative regulation of cytokine production",1,1,FALSE
+"GO:BP","GO:0001822","kidney development",1,1,FALSE
+"GO:BP","GO:0001823","mesonephros development",1,1,FALSE
 "GO:BP","GO:0001894","tissue homeostasis",1,1,FALSE
 "GO:BP","GO:0001944","vasculature development",1,1,FALSE
-"GO:BP","GO:0002376","immune system process",1,1,FALSE
+"GO:BP","GO:0002253","activation of immune response",1,1,FALSE
+"GO:BP","GO:0002376","immune system process",1,2,FALSE
+"GO:BP","GO:0002429","immune response-activating cell surface receptor signaling pathway",1,1,FALSE
 "GO:BP","GO:0002521","leukocyte differentiation",1,1,FALSE
+"GO:BP","GO:0002682","regulation of immune system process",1,1,FALSE
+"GO:BP","GO:0002684","positive regulation of immune system process",1,1,FALSE
+"GO:BP","GO:0002757","immune response-activating signaling pathway",1,1,FALSE
+"GO:BP","GO:0002764","immune response-regulating signaling pathway",1,1,FALSE
+"GO:BP","GO:0002768","immune response-regulating cell surface receptor signaling pathway",1,1,FALSE
 "GO:BP","GO:0002790","peptide secretion",1,1,FALSE
-"GO:BP","GO:0003008","system process",1,1,FALSE
-"GO:BP","GO:0003013","circulatory system process",1,1,FALSE
+"GO:BP","GO:0003006","developmental process involved in reproduction",1,1,FALSE
+"GO:BP","GO:0003008","system process",1,3,FALSE
+"GO:BP","GO:0003013","circulatory system process",1,2,FALSE
+"GO:BP","GO:0003016","respiratory system process",1,1,FALSE
 "GO:BP","GO:0003018","vascular process in circulatory system",1,1,FALSE
-"GO:BP","GO:0005975","carbohydrate metabolic process",1,1,FALSE
-"GO:BP","GO:0005976","polysaccharide metabolic process",1,1,FALSE
-"GO:BP","GO:0005977","glycogen metabolic process",1,1,FALSE
+"GO:BP","GO:0005975","carbohydrate metabolic process",1,2,FALSE
+"GO:BP","GO:0005976","polysaccharide metabolic process",1,2,FALSE
+"GO:BP","GO:0005977","glycogen metabolic process",1,2,FALSE
 "GO:BP","GO:0005996","monosaccharide metabolic process",1,1,FALSE
 "GO:BP","GO:0006006","glucose metabolic process",1,1,FALSE
 "GO:BP","GO:0006066","alcohol metabolic process",1,1,FALSE
-"GO:BP","GO:0006091","generation of precursor metabolites and energy",1,1,FALSE
+"GO:BP","GO:0006091","generation of precursor metabolites and energy",1,2,FALSE
 "GO:BP","GO:0006094","gluconeogenesis",1,1,FALSE
-"GO:BP","GO:0006109","regulation of carbohydrate metabolic process",1,1,FALSE
+"GO:BP","GO:0006109","regulation of carbohydrate metabolic process",1,2,FALSE
 "GO:BP","GO:0006111","regulation of gluconeogenesis",1,1,FALSE
-"GO:BP","GO:0006112","energy reserve metabolic process",1,1,FALSE
+"GO:BP","GO:0006112","energy reserve metabolic process",1,2,FALSE
+"GO:BP","GO:0006139","nucleobase-containing compound metabolic process",1,5,FALSE
+"GO:BP","GO:0006259","DNA metabolic process",1,3,FALSE
+"GO:BP","GO:0006281","DNA repair",1,1,FALSE
+"GO:BP","GO:0006307","DNA alkylation repair",1,1,FALSE
+"GO:BP","GO:0006310","DNA recombination",1,1,FALSE
+"GO:BP","GO:0006325","chromatin organization",1,1,FALSE
+"GO:BP","GO:0006338","chromatin remodeling",1,1,FALSE
+"GO:BP","GO:0006351","DNA-templated transcription",1,2,FALSE
+"GO:BP","GO:0006355","regulation of DNA-templated transcription",1,2,FALSE
+"GO:BP","GO:0006357","regulation of transcription by RNA polymerase II",1,2,FALSE
+"GO:BP","GO:0006366","transcription by RNA polymerase II",1,2,FALSE
+"GO:BP","GO:0006396","RNA processing",1,1,FALSE
+"GO:BP","GO:0006401","RNA catabolic process",1,1,FALSE
+"GO:BP","GO:0006402","mRNA catabolic process",1,1,FALSE
+"GO:BP","GO:0006508","proteolysis",1,1,FALSE
+"GO:BP","GO:0006511","ubiquitin-dependent protein catabolic process",1,1,FALSE
+"GO:BP","GO:0006518","peptide metabolic process",1,1,FALSE
 "GO:BP","GO:0006629","lipid metabolic process",1,1,FALSE
-"GO:BP","GO:0006810","transport",1,2,FALSE
+"GO:BP","GO:0006810","transport",1,3,FALSE
+"GO:BP","GO:0006869","lipid transport",1,1,FALSE
 "GO:BP","GO:0006897","endocytosis",1,1,FALSE
 "GO:BP","GO:0006909","phagocytosis",1,1,FALSE
 "GO:BP","GO:0006914","autophagy",1,1,FALSE
-"GO:BP","GO:0007154","cell communication",1,2,FALSE
-"GO:BP","GO:0007165","signal transduction",1,2,FALSE
-"GO:BP","GO:0007166","cell surface receptor signaling pathway",1,1,FALSE
-"GO:BP","GO:0007186","G protein-coupled receptor signaling pathway",1,1,FALSE
-"GO:BP","GO:0007188","adenylate cyclase-modulating G protein-coupled receptor signaling pathway",1,1,FALSE
-"GO:BP","GO:0007189","adenylate cyclase-activating G protein-coupled receptor signaling pathway",1,1,FALSE
-"GO:BP","GO:0007267","cell-cell signaling",1,1,FALSE
-"GO:BP","GO:0007275","multicellular organism development",1,1,FALSE
-"GO:BP","GO:0007399","nervous system development",1,1,FALSE
+"GO:BP","GO:0006950","response to stress",1,1,FALSE
+"GO:BP","GO:0006955","immune response",1,1,FALSE
+"GO:BP","GO:0006974","DNA damage response",1,1,FALSE
+"GO:BP","GO:0006996","organelle organization",1,2,FALSE
+"GO:BP","GO:0007049","cell cycle",1,2,FALSE
+"GO:BP","GO:0007088","regulation of mitotic nuclear division",1,1,FALSE
+"GO:BP","GO:0007127","meiosis I",1,1,FALSE
+"GO:BP","GO:0007131","reciprocal meiotic recombination",1,1,FALSE
+"GO:BP","GO:0007140","male meiotic nuclear division",1,1,FALSE
+"GO:BP","GO:0007141","male meiosis I",1,1,FALSE
+"GO:BP","GO:0007154","cell communication",1,6,FALSE
+"GO:BP","GO:0007165","signal transduction",1,5,FALSE
+"GO:BP","GO:0007166","cell surface receptor signaling pathway",1,3,FALSE
+"GO:BP","GO:0007167","enzyme-linked receptor protein signaling pathway",1,1,FALSE
+"GO:BP","GO:0007169","cell surface receptor protein tyrosine kinase signaling pathway",1,1,FALSE
+"GO:BP","GO:0007178","cell surface receptor protein serine/threonine kinase signaling pathway",1,1,FALSE
+"GO:BP","GO:0007186","G protein-coupled receptor signaling pathway",1,2,FALSE
+"GO:BP","GO:0007188","adenylate cyclase-modulating G protein-coupled receptor signaling pathway",1,2,FALSE
+"GO:BP","GO:0007189","adenylate cyclase-activating G protein-coupled receptor signaling pathway",1,2,FALSE
+"GO:BP","GO:0007218","neuropeptide signaling pathway",1,1,FALSE
+"GO:BP","GO:0007267","cell-cell signaling",1,3,FALSE
+"GO:BP","GO:0007275","multicellular organism development",1,2,FALSE
+"GO:BP","GO:0007276","gamete generation",1,1,FALSE
+"GO:BP","GO:0007283","spermatogenesis",1,1,FALSE
+"GO:BP","GO:0007346","regulation of mitotic cell cycle",1,1,FALSE
+"GO:BP","GO:0007399","nervous system development",1,2,FALSE
+"GO:BP","GO:0007585","respiratory gaseous exchange by respiratory system",1,1,FALSE
 "GO:BP","GO:0007610","behavior",1,2,FALSE
 "GO:BP","GO:0007631","feeding behavior",1,2,FALSE
+"GO:BP","GO:0008015","blood circulation",1,1,FALSE
 "GO:BP","GO:0008104","intracellular protein localization",1,1,FALSE
-"GO:BP","GO:0008150","biological_process",1,2,FALSE
-"GO:BP","GO:0008152","metabolic process",1,2,FALSE
+"GO:BP","GO:0008150","biological_process",1,8,FALSE
+"GO:BP","GO:0008152","metabolic process",1,8,FALSE
 "GO:BP","GO:0008202","steroid metabolic process",1,1,FALSE
 "GO:BP","GO:0008203","cholesterol metabolic process",1,1,FALSE
-"GO:BP","GO:0008283","cell population proliferation",1,1,FALSE
+"GO:BP","GO:0008217","regulation of blood pressure",1,1,FALSE
+"GO:BP","GO:0008277","regulation of G protein-coupled receptor signaling pathway",1,1,FALSE
+"GO:BP","GO:0008283","cell population proliferation",1,2,FALSE
 "GO:BP","GO:0008284","positive regulation of cell population proliferation",1,1,FALSE
-"GO:BP","GO:0009056","catabolic process",1,1,FALSE
-"GO:BP","GO:0009058","biosynthetic process",1,1,FALSE
+"GO:BP","GO:0009056","catabolic process",1,3,FALSE
+"GO:BP","GO:0009057","macromolecule catabolic process",1,2,FALSE
+"GO:BP","GO:0009058","biosynthetic process",1,7,FALSE
+"GO:BP","GO:0009059","macromolecule biosynthetic process",1,6,FALSE
 "GO:BP","GO:0009306","protein secretion",1,1,FALSE
 "GO:BP","GO:0009653","anatomical structure morphogenesis",1,1,FALSE
-"GO:BP","GO:0009719","response to endogenous stimulus",1,2,FALSE
-"GO:BP","GO:0009725","response to hormone",1,2,FALSE
-"GO:BP","GO:0009889","regulation of biosynthetic process",1,1,FALSE
-"GO:BP","GO:0009890","negative regulation of biosynthetic process",1,1,FALSE
-"GO:BP","GO:0009892","negative regulation of metabolic process",1,1,FALSE
-"GO:BP","GO:0009894","regulation of catabolic process",1,1,FALSE
+"GO:BP","GO:0009719","response to endogenous stimulus",1,3,FALSE
+"GO:BP","GO:0009725","response to hormone",1,3,FALSE
+"GO:BP","GO:0009888","tissue development",1,2,FALSE
+"GO:BP","GO:0009889","regulation of biosynthetic process",1,6,FALSE
+"GO:BP","GO:0009890","negative regulation of biosynthetic process",1,4,FALSE
+"GO:BP","GO:0009891","positive regulation of biosynthetic process",1,1,FALSE
+"GO:BP","GO:0009892","negative regulation of metabolic process",1,4,FALSE
+"GO:BP","GO:0009893","positive regulation of metabolic process",1,2,FALSE
+"GO:BP","GO:0009894","regulation of catabolic process",1,2,FALSE
 "GO:BP","GO:0009895","negative regulation of catabolic process",1,1,FALSE
-"GO:BP","GO:0009914","hormone transport",1,1,FALSE
-"GO:BP","GO:0009987","cellular process",1,2,FALSE
+"GO:BP","GO:0009896","positive regulation of catabolic process",1,1,FALSE
+"GO:BP","GO:0009914","hormone transport",1,2,FALSE
+"GO:BP","GO:0009966","regulation of signal transduction",1,3,FALSE
+"GO:BP","GO:0009967","positive regulation of signal transduction",1,3,FALSE
+"GO:BP","GO:0009968","negative regulation of signal transduction",1,1,FALSE
+"GO:BP","GO:0009987","cellular process",1,8,FALSE
 "GO:BP","GO:0010232","vascular transport",1,1,FALSE
+"GO:BP","GO:0010467","gene expression",1,5,FALSE
+"GO:BP","GO:0010468","regulation of gene expression",1,4,FALSE
+"GO:BP","GO:0010498","proteasomal protein catabolic process",1,1,FALSE
 "GO:BP","GO:0010506","regulation of autophagy",1,1,FALSE
 "GO:BP","GO:0010507","negative regulation of autophagy",1,1,FALSE
-"GO:BP","GO:0010817","regulation of hormone levels",1,1,FALSE
+"GO:BP","GO:0010526","transposable element silencing",1,1,FALSE
+"GO:BP","GO:0010556","regulation of macromolecule biosynthetic process",1,5,FALSE
+"GO:BP","GO:0010557","positive regulation of macromolecule biosynthetic process",1,1,FALSE
+"GO:BP","GO:0010558","negative regulation of macromolecule biosynthetic process",1,3,FALSE
+"GO:BP","GO:0010564","regulation of cell cycle process",1,1,FALSE
+"GO:BP","GO:0010604","positive regulation of macromolecule metabolic process",1,2,FALSE
+"GO:BP","GO:0010605","negative regulation of macromolecule metabolic process",1,3,FALSE
+"GO:BP","GO:0010608","post-transcriptional regulation of gene expression",1,1,FALSE
+"GO:BP","GO:0010628","positive regulation of gene expression",1,1,FALSE
+"GO:BP","GO:0010629","negative regulation of gene expression",1,3,FALSE
+"GO:BP","GO:0010638","positive regulation of organelle organization",1,1,FALSE
+"GO:BP","GO:0010646","regulation of cell communication",1,3,FALSE
+"GO:BP","GO:0010647","positive regulation of cell communication",1,3,FALSE
+"GO:BP","GO:0010648","negative regulation of cell communication",1,1,FALSE
+"GO:BP","GO:0010817","regulation of hormone levels",1,3,FALSE
+"GO:BP","GO:0010876","lipid localization",1,1,FALSE
+"GO:BP","GO:0010883","regulation of lipid storage",1,1,FALSE
 "GO:BP","GO:0010906","regulation of glucose metabolic process",1,1,FALSE
 "GO:BP","GO:0014009","glial cell proliferation",1,1,FALSE
 "GO:BP","GO:0015031","protein transport",1,1,FALSE
 "GO:BP","GO:0015833","peptide transport",1,1,FALSE
-"GO:BP","GO:0015980","energy derivation by oxidation of organic compounds",1,1,FALSE
+"GO:BP","GO:0015850","organic hydroxy compound transport",1,1,FALSE
+"GO:BP","GO:0015980","energy derivation by oxidation of organic compounds",1,2,FALSE
+"GO:BP","GO:0016043","cellular component organization",1,2,FALSE
 "GO:BP","GO:0016051","carbohydrate biosynthetic process",1,1,FALSE
+"GO:BP","GO:0016070","RNA metabolic process",1,3,FALSE
+"GO:BP","GO:0016071","mRNA metabolic process",1,1,FALSE
+"GO:BP","GO:0016073","snRNA metabolic process",1,1,FALSE
 "GO:BP","GO:0016125","sterol metabolic process",1,1,FALSE
+"GO:BP","GO:0016180","snRNA processing",1,1,FALSE
 "GO:BP","GO:0016192","vesicle-mediated transport",1,1,FALSE
+"GO:BP","GO:0016485","protein processing",1,1,FALSE
+"GO:BP","GO:0016486","peptide hormone processing",1,1,FALSE
+"GO:BP","GO:0016567","protein ubiquitination",1,1,FALSE
+"GO:BP","GO:0019219","regulation of nucleobase-containing compound metabolic process",1,4,FALSE
 "GO:BP","GO:0019221","cytokine-mediated signaling pathway",1,1,FALSE
-"GO:BP","GO:0019222","regulation of metabolic process",1,2,FALSE
+"GO:BP","GO:0019222","regulation of metabolic process",1,7,FALSE
 "GO:BP","GO:0019318","hexose metabolic process",1,1,FALSE
 "GO:BP","GO:0019319","hexose biosynthetic process",1,1,FALSE
-"GO:BP","GO:0019953","sexual reproduction",1,1,FALSE
+"GO:BP","GO:0019538","protein metabolic process",1,2,FALSE
+"GO:BP","GO:0019722","calcium-mediated signaling",1,1,FALSE
+"GO:BP","GO:0019915","lipid storage",1,1,FALSE
+"GO:BP","GO:0019941","modification-dependent protein catabolic process",1,1,FALSE
+"GO:BP","GO:0019953","sexual reproduction",1,2,FALSE
 "GO:BP","GO:0022008","neurogenesis",1,1,FALSE
-"GO:BP","GO:0022414","reproductive process",1,1,FALSE
-"GO:BP","GO:0023052","signaling",1,2,FALSE
-"GO:BP","GO:0023061","signal release",1,1,FALSE
+"GO:BP","GO:0022402","cell cycle process",1,2,FALSE
+"GO:BP","GO:0022414","reproductive process",1,2,FALSE
+"GO:BP","GO:0022607","cellular component assembly",1,2,FALSE
+"GO:BP","GO:0023051","regulation of signaling",1,3,FALSE
+"GO:BP","GO:0023052","signaling",1,6,FALSE
+"GO:BP","GO:0023056","positive regulation of signaling",1,3,FALSE
+"GO:BP","GO:0023057","negative regulation of signaling",1,1,FALSE
+"GO:BP","GO:0023061","signal release",1,2,FALSE
+"GO:BP","GO:0030030","cell projection organization",1,1,FALSE
+"GO:BP","GO:0030031","cell projection assembly",1,1,FALSE
+"GO:BP","GO:0030032","lamellipodium assembly",1,1,FALSE
+"GO:BP","GO:0030070","insulin processing",1,1,FALSE
 "GO:BP","GO:0030072","peptide hormone secretion",1,1,FALSE
 "GO:BP","GO:0030073","insulin secretion",1,1,FALSE
 "GO:BP","GO:0030097","hemopoiesis",1,1,FALSE
 "GO:BP","GO:0030098","lymphocyte differentiation",1,1,FALSE
-"GO:BP","GO:0030154","cell differentiation",1,1,FALSE
+"GO:BP","GO:0030154","cell differentiation",1,3,FALSE
+"GO:BP","GO:0030163","protein catabolic process",1,1,FALSE
 "GO:BP","GO:0030217","T cell differentiation",1,1,FALSE
-"GO:BP","GO:0031667","response to nutrient levels",1,1,FALSE
+"GO:BP","GO:0031507","heterochromatin formation",1,1,FALSE
+"GO:BP","GO:0031667","response to nutrient levels",1,2,FALSE
+"GO:BP","GO:0031929","TOR signaling",1,1,FALSE
+"GO:BP","GO:0032006","regulation of TOR signaling",1,1,FALSE
+"GO:BP","GO:0032007","negative regulation of TOR signaling",1,1,FALSE
 "GO:BP","GO:0032094","response to food",1,1,FALSE
-"GO:BP","GO:0032501","multicellular organismal process",1,2,FALSE
-"GO:BP","GO:0032502","developmental process",1,1,FALSE
+"GO:BP","GO:0032098","regulation of appetite",1,1,FALSE
+"GO:BP","GO:0032196","transposition",1,1,FALSE
+"GO:BP","GO:0032197","retrotransposition",1,1,FALSE
+"GO:BP","GO:0032368","regulation of lipid transport",1,1,FALSE
+"GO:BP","GO:0032446","protein modification by small protein conjugation",1,1,FALSE
+"GO:BP","GO:0032501","multicellular organismal process",1,5,FALSE
+"GO:BP","GO:0032502","developmental process",1,4,FALSE
+"GO:BP","GO:0032640","tumor necrosis factor production",1,1,FALSE
+"GO:BP","GO:0032680","regulation of tumor necrosis factor production",1,1,FALSE
+"GO:BP","GO:0032720","negative regulation of tumor necrosis factor production",1,1,FALSE
+"GO:BP","GO:0032774","RNA biosynthetic process",1,3,FALSE
 "GO:BP","GO:0032868","response to insulin",1,1,FALSE
 "GO:BP","GO:0032870","cellular response to hormone stimulus",1,1,FALSE
-"GO:BP","GO:0032879","regulation of localization",1,1,FALSE
-"GO:BP","GO:0032940","secretion by cell",1,1,FALSE
-"GO:BP","GO:0033036","macromolecule localization",1,1,FALSE
+"GO:BP","GO:0032879","regulation of localization",1,2,FALSE
+"GO:BP","GO:0032881","regulation of polysaccharide metabolic process",1,1,FALSE
+"GO:BP","GO:0032940","secretion by cell",1,2,FALSE
+"GO:BP","GO:0033036","macromolecule localization",1,2,FALSE
+"GO:BP","GO:0033043","regulation of organelle organization",1,1,FALSE
+"GO:BP","GO:0033059","cellular pigmentation",1,1,FALSE
 "GO:BP","GO:0033210","leptin-mediated signaling pathway",1,1,FALSE
-"GO:BP","GO:0033500","carbohydrate homeostasis",1,1,FALSE
+"GO:BP","GO:0033500","carbohydrate homeostasis",1,2,FALSE
+"GO:BP","GO:0033554","cellular response to stress",1,1,FALSE
 "GO:BP","GO:0034097","response to cytokine",1,1,FALSE
 "GO:BP","GO:0034103","regulation of tissue remodeling",1,2,FALSE
+"GO:BP","GO:0034654","nucleobase-containing compound biosynthetic process",1,4,FALSE
+"GO:BP","GO:0034655","nucleobase-containing compound catabolic process",1,1,FALSE
 "GO:BP","GO:0035239","tube morphogenesis",1,1,FALSE
+"GO:BP","GO:0035264","multicellular organism growth",1,1,FALSE
 "GO:BP","GO:0035265","organ growth",1,1,FALSE
-"GO:BP","GO:0035295","tube development",1,1,FALSE
+"GO:BP","GO:0035295","tube development",1,2,FALSE
+"GO:BP","GO:0035556","intracellular signal transduction",1,3,FALSE
 "GO:BP","GO:0035592","establishment of protein localization to extracellular region",1,1,FALSE
-"GO:BP","GO:0040007","growth",1,1,FALSE
+"GO:BP","GO:0035825","homologous recombination",1,1,FALSE
+"GO:BP","GO:0035929","steroid hormone secretion",1,1,FALSE
+"GO:BP","GO:0035930","corticosteroid hormone secretion",1,1,FALSE
+"GO:BP","GO:0035933","glucocorticoid secretion",1,1,FALSE
+"GO:BP","GO:0035934","corticosterone secretion",1,1,FALSE
+"GO:BP","GO:0036162","oxytocin production",1,1,FALSE
+"GO:BP","GO:0036211","protein modification process",1,1,FALSE
+"GO:BP","GO:0040007","growth",1,2,FALSE
+"GO:BP","GO:0040008","regulation of growth",1,1,FALSE
+"GO:BP","GO:0040014","regulation of multicellular organism growth",1,1,FALSE
+"GO:BP","GO:0040029","epigenetic regulation of gene expression",1,1,FALSE
 "GO:BP","GO:0042063","gliogenesis",1,1,FALSE
 "GO:BP","GO:0042110","T cell activation",1,1,FALSE
-"GO:BP","GO:0042127","regulation of cell population proliferation",1,1,FALSE
-"GO:BP","GO:0042221","response to chemical",1,2,FALSE
-"GO:BP","GO:0042592","homeostatic process",1,2,FALSE
-"GO:BP","GO:0042593","glucose homeostasis",1,1,FALSE
+"GO:BP","GO:0042127","regulation of cell population proliferation",1,2,FALSE
+"GO:BP","GO:0042221","response to chemical",1,4,FALSE
+"GO:BP","GO:0042245","RNA repair",1,1,FALSE
+"GO:BP","GO:0042445","hormone metabolic process",1,1,FALSE
+"GO:BP","GO:0042592","homeostatic process",1,4,FALSE
+"GO:BP","GO:0042593","glucose homeostasis",1,2,FALSE
 "GO:BP","GO:0042755","eating behavior",1,1,FALSE
-"GO:BP","GO:0043170","macromolecule metabolic process",1,1,FALSE
+"GO:BP","GO:0043043","peptide biosynthetic process",1,1,FALSE
+"GO:BP","GO:0043161","proteasome-mediated ubiquitin-dependent protein catabolic process",1,1,FALSE
+"GO:BP","GO:0043170","macromolecule metabolic process",1,7,FALSE
+"GO:BP","GO:0043200","response to amino acid",1,1,FALSE
+"GO:BP","GO:0043201","response to L-leucine",1,1,FALSE
 "GO:BP","GO:0043255","regulation of carbohydrate biosynthetic process",1,1,FALSE
-"GO:BP","GO:0043434","response to peptide hormone",1,1,FALSE
-"GO:BP","GO:0044042","glucan metabolic process",1,1,FALSE
-"GO:BP","GO:0044238","primary metabolic process",1,1,FALSE
+"GO:BP","GO:0043412","macromolecule modification",1,1,FALSE
+"GO:BP","GO:0043434","response to peptide hormone",1,2,FALSE
+"GO:BP","GO:0043467","regulation of generation of precursor metabolites and energy",1,1,FALSE
+"GO:BP","GO:0043473","pigmentation",1,1,FALSE
+"GO:BP","GO:0043487","regulation of RNA stability",1,1,FALSE
+"GO:BP","GO:0043488","regulation of mRNA stability",1,1,FALSE
+"GO:BP","GO:0043576","regulation of respiratory gaseous exchange",1,1,FALSE
+"GO:BP","GO:0043632","modification-dependent macromolecule catabolic process",1,1,FALSE
+"GO:BP","GO:0043687","post-translational protein modification",1,1,FALSE
+"GO:BP","GO:0044042","glucan metabolic process",1,2,FALSE
+"GO:BP","GO:0044057","regulation of system process",1,2,FALSE
+"GO:BP","GO:0044060","regulation of endocrine process",1,1,FALSE
+"GO:BP","GO:0044065","regulation of respiratory system process",1,1,FALSE
+"GO:BP","GO:0044085","cellular component biogenesis",1,2,FALSE
+"GO:BP","GO:0044238","primary metabolic process",1,7,FALSE
 "GO:BP","GO:0044281","small molecule metabolic process",1,1,FALSE
 "GO:BP","GO:0044283","small molecule biosynthetic process",1,1,FALSE
 "GO:BP","GO:0044320","cellular response to leptin stimulus",1,1,FALSE
@@ -123,130 +282,411 @@
 "GO:BP","GO:0045124","regulation of bone resorption",1,1,FALSE
 "GO:BP","GO:0045184","establishment of protein localization",1,1,FALSE
 "GO:BP","GO:0045321","leukocyte activation",1,1,FALSE
+"GO:BP","GO:0045444","fat cell differentiation",1,1,FALSE
 "GO:BP","GO:0045453","bone resorption",1,1,FALSE
+"GO:BP","GO:0045595","regulation of cell differentiation",1,1,FALSE
+"GO:BP","GO:0045598","regulation of fat cell differentiation",1,1,FALSE
 "GO:BP","GO:0045721","negative regulation of gluconeogenesis",1,1,FALSE
+"GO:BP","GO:0045745","positive regulation of G protein-coupled receptor signaling pathway",1,1,FALSE
 "GO:BP","GO:0045780","positive regulation of bone resorption",1,1,FALSE
+"GO:BP","GO:0045787","positive regulation of cell cycle",1,1,FALSE
+"GO:BP","GO:0045814","negative regulation of gene expression, epigenetic",1,1,FALSE
+"GO:BP","GO:0045840","positive regulation of mitotic nuclear division",1,1,FALSE
+"GO:BP","GO:0045893","positive regulation of DNA-templated transcription",1,1,FALSE
 "GO:BP","GO:0045912","negative regulation of carbohydrate metabolic process",1,1,FALSE
+"GO:BP","GO:0045944","positive regulation of transcription by RNA polymerase II",1,1,FALSE
 "GO:BP","GO:0046364","monosaccharide biosynthetic process",1,1,FALSE
 "GO:BP","GO:0046649","lymphocyte activation",1,1,FALSE
 "GO:BP","GO:0046849","bone remodeling",1,2,FALSE
 "GO:BP","GO:0046850","regulation of bone remodeling",1,2,FALSE
-"GO:BP","GO:0046879","hormone secretion",1,1,FALSE
-"GO:BP","GO:0046903","secretion",1,1,FALSE
+"GO:BP","GO:0046879","hormone secretion",1,2,FALSE
+"GO:BP","GO:0046883","regulation of hormone secretion",1,1,FALSE
+"GO:BP","GO:0046903","secretion",1,2,FALSE
+"GO:BP","GO:0048232","male gamete generation",1,1,FALSE
+"GO:BP","GO:0048285","organelle fission",1,2,FALSE
 "GO:BP","GO:0048468","cell development",1,1,FALSE
-"GO:BP","GO:0048513","animal organ development",1,1,FALSE
+"GO:BP","GO:0048513","animal organ development",1,3,FALSE
 "GO:BP","GO:0048514","blood vessel morphogenesis",1,1,FALSE
-"GO:BP","GO:0048518","positive regulation of biological process",1,2,FALSE
-"GO:BP","GO:0048519","negative regulation of biological process",1,1,FALSE
-"GO:BP","GO:0048522","positive regulation of cellular process",1,1,FALSE
-"GO:BP","GO:0048523","negative regulation of cellular process",1,1,FALSE
-"GO:BP","GO:0048589","developmental growth",1,1,FALSE
+"GO:BP","GO:0048518","positive regulation of biological process",1,6,FALSE
+"GO:BP","GO:0048519","negative regulation of biological process",1,4,FALSE
+"GO:BP","GO:0048522","positive regulation of cellular process",1,5,FALSE
+"GO:BP","GO:0048523","negative regulation of cellular process",1,4,FALSE
+"GO:BP","GO:0048583","regulation of response to stimulus",1,3,FALSE
+"GO:BP","GO:0048584","positive regulation of response to stimulus",1,3,FALSE
+"GO:BP","GO:0048585","negative regulation of response to stimulus",1,1,FALSE
+"GO:BP","GO:0048589","developmental growth",1,2,FALSE
+"GO:BP","GO:0048609","multicellular organismal reproductive process",1,1,FALSE
+"GO:BP","GO:0048638","regulation of developmental growth",1,1,FALSE
 "GO:BP","GO:0048646","anatomical structure formation involved in morphogenesis",1,1,FALSE
-"GO:BP","GO:0048731","system development",1,1,FALSE
+"GO:BP","GO:0048731","system development",1,2,FALSE
 "GO:BP","GO:0048771","tissue remodeling",1,2,FALSE
-"GO:BP","GO:0048856","anatomical structure development",1,1,FALSE
-"GO:BP","GO:0048869","cellular developmental process",1,1,FALSE
-"GO:BP","GO:0048871","multicellular organismal-level homeostasis",1,2,FALSE
-"GO:BP","GO:0048878","chemical homeostasis",1,1,FALSE
-"GO:BP","GO:0050789","regulation of biological process",1,2,FALSE
-"GO:BP","GO:0050794","regulation of cellular process",1,2,FALSE
+"GO:BP","GO:0048856","anatomical structure development",1,3,FALSE
+"GO:BP","GO:0048869","cellular developmental process",1,3,FALSE
+"GO:BP","GO:0048870","cell motility",1,1,FALSE
+"GO:BP","GO:0048871","multicellular organismal-level homeostasis",1,3,FALSE
+"GO:BP","GO:0048878","chemical homeostasis",1,2,FALSE
+"GO:BP","GO:0050776","regulation of immune response",1,1,FALSE
+"GO:BP","GO:0050778","positive regulation of immune response",1,1,FALSE
+"GO:BP","GO:0050779","RNA destabilization",1,1,FALSE
+"GO:BP","GO:0050789","regulation of biological process",1,8,FALSE
+"GO:BP","GO:0050793","regulation of developmental process",1,1,FALSE
+"GO:BP","GO:0050794","regulation of cellular process",1,7,FALSE
 "GO:BP","GO:0050795","regulation of behavior",1,2,FALSE
-"GO:BP","GO:0050896","response to stimulus",1,2,FALSE
-"GO:BP","GO:0051049","regulation of transport",1,1,FALSE
-"GO:BP","GO:0051179","localization",1,2,FALSE
-"GO:BP","GO:0051234","establishment of localization",1,2,FALSE
-"GO:BP","GO:0051239","regulation of multicellular organismal process",1,2,FALSE
+"GO:BP","GO:0050851","antigen receptor-mediated signaling pathway",1,1,FALSE
+"GO:BP","GO:0050852","T cell receptor signaling pathway",1,1,FALSE
+"GO:BP","GO:0050854","regulation of antigen receptor-mediated signaling pathway",1,1,FALSE
+"GO:BP","GO:0050856","regulation of T cell receptor signaling pathway",1,1,FALSE
+"GO:BP","GO:0050857","positive regulation of antigen receptor-mediated signaling pathway",1,1,FALSE
+"GO:BP","GO:0050862","positive regulation of T cell receptor signaling pathway",1,1,FALSE
+"GO:BP","GO:0050873","brown fat cell differentiation",1,1,FALSE
+"GO:BP","GO:0050886","endocrine process",1,1,FALSE
+"GO:BP","GO:0050896","response to stimulus",1,6,FALSE
+"GO:BP","GO:0051046","regulation of secretion",1,1,FALSE
+"GO:BP","GO:0051049","regulation of transport",1,2,FALSE
+"GO:BP","GO:0051052","regulation of DNA metabolic process",1,1,FALSE
+"GO:BP","GO:0051128","regulation of cellular component organization",1,1,FALSE
+"GO:BP","GO:0051130","positive regulation of cellular component organization",1,1,FALSE
+"GO:BP","GO:0051179","localization",1,3,FALSE
+"GO:BP","GO:0051234","establishment of localization",1,3,FALSE
+"GO:BP","GO:0051239","regulation of multicellular organismal process",1,4,FALSE
 "GO:BP","GO:0051240","positive regulation of multicellular organismal process",1,2,FALSE
-"GO:BP","GO:0051716","cellular response to stimulus",1,2,FALSE
+"GO:BP","GO:0051241","negative regulation of multicellular organismal process",1,1,FALSE
+"GO:BP","GO:0051252","regulation of RNA metabolic process",1,3,FALSE
+"GO:BP","GO:0051254","positive regulation of RNA metabolic process",1,2,FALSE
+"GO:BP","GO:0051321","meiotic cell cycle",1,1,FALSE
+"GO:BP","GO:0051604","protein maturation",1,1,FALSE
+"GO:BP","GO:0051716","cellular response to stimulus",1,6,FALSE
+"GO:BP","GO:0051726","regulation of cell cycle",1,1,FALSE
+"GO:BP","GO:0051783","regulation of nuclear division",1,1,FALSE
+"GO:BP","GO:0051785","positive regulation of nuclear division",1,1,FALSE
 "GO:BP","GO:0060249","anatomical structure homeostasis",1,1,FALSE
+"GO:BP","GO:0060255","regulation of macromolecule metabolic process",1,5,FALSE
 "GO:BP","GO:0060259","regulation of feeding behavior",1,2,FALSE
 "GO:BP","GO:0060348","bone development",1,1,FALSE
+"GO:BP","GO:0060390","regulation of SMAD protein signal transduction",1,1,FALSE
+"GO:BP","GO:0060391","positive regulation of SMAD protein signal transduction",1,1,FALSE
+"GO:BP","GO:0060395","SMAD protein signal transduction",1,1,FALSE
+"GO:BP","GO:0060429","epithelium development",1,1,FALSE
+"GO:BP","GO:0060612","adipose tissue development",1,1,FALSE
+"GO:BP","GO:0060986","endocrine hormone secretion",1,1,FALSE
+"GO:BP","GO:0061013","regulation of mRNA catabolic process",1,1,FALSE
+"GO:BP","GO:0061014","positive regulation of mRNA catabolic process",1,1,FALSE
+"GO:BP","GO:0061157","mRNA destabilization",1,1,FALSE
+"GO:BP","GO:0061448","connective tissue development",1,1,FALSE
 "GO:BP","GO:0061919","process utilizing autophagic mechanism",1,1,FALSE
+"GO:BP","GO:0061982","meiosis I cell cycle process",1,1,FALSE
 "GO:BP","GO:0062012","regulation of small molecule metabolic process",1,1,FALSE
 "GO:BP","GO:0062014","negative regulation of small molecule metabolic process",1,1,FALSE
-"GO:BP","GO:0065007","biological regulation",1,2,FALSE
-"GO:BP","GO:0065008","regulation of biological quality",1,1,FALSE
-"GO:BP","GO:0070887","cellular response to chemical stimulus",1,1,FALSE
+"GO:BP","GO:0065007","biological regulation",1,8,FALSE
+"GO:BP","GO:0065008","regulation of biological quality",1,4,FALSE
+"GO:BP","GO:0070341","fat cell proliferation",1,1,FALSE
+"GO:BP","GO:0070343","white fat cell proliferation",1,1,FALSE
+"GO:BP","GO:0070344","regulation of fat cell proliferation",1,1,FALSE
+"GO:BP","GO:0070350","regulation of white fat cell proliferation",1,1,FALSE
+"GO:BP","GO:0070534","protein K63-linked ubiquitination",1,1,FALSE
+"GO:BP","GO:0070647","protein modification by small protein conjugation or removal",1,1,FALSE
+"GO:BP","GO:0070828","heterochromatin organization",1,1,FALSE
+"GO:BP","GO:0070873","regulation of glycogen metabolic process",1,1,FALSE
+"GO:BP","GO:0070887","cellular response to chemical stimulus",1,2,FALSE
+"GO:BP","GO:0071229","cellular response to acid chemical",1,1,FALSE
+"GO:BP","GO:0071230","cellular response to amino acid stimulus",1,1,FALSE
+"GO:BP","GO:0071233","cellular response to L-leucine",1,1,FALSE
 "GO:BP","GO:0071345","cellular response to cytokine stimulus",1,1,FALSE
 "GO:BP","GO:0071495","cellular response to endogenous stimulus",1,1,FALSE
+"GO:BP","GO:0071596","ubiquitin-dependent protein catabolic process via the N-end rule pathway",1,1,FALSE
 "GO:BP","GO:0071692","protein localization to extracellular region",1,1,FALSE
 "GO:BP","GO:0071705","nitrogen compound transport",1,1,FALSE
+"GO:BP","GO:0071706","tumor necrosis factor superfamily cytokine production",1,1,FALSE
+"GO:BP","GO:0071840","cellular component organization or biogenesis",1,2,FALSE
+"GO:BP","GO:0071897","DNA biosynthetic process",1,1,FALSE
+"GO:BP","GO:0072001","renal system development",1,1,FALSE
+"GO:BP","GO:0072073","kidney epithelium development",1,1,FALSE
+"GO:BP","GO:0072163","mesonephric epithelium development",1,1,FALSE
+"GO:BP","GO:0072164","mesonephric tubule development",1,1,FALSE
 "GO:BP","GO:0072359","circulatory system development",1,1,FALSE
-"GO:BP","GO:0080090","regulation of primary metabolic process",1,1,FALSE
+"GO:BP","GO:0080090","regulation of primary metabolic process",1,5,FALSE
+"GO:BP","GO:0090068","positive regulation of cell cycle process",1,1,FALSE
+"GO:BP","GO:0090092","regulation of transmembrane receptor protein serine/threonine kinase signaling pathway",1,1,FALSE
+"GO:BP","GO:0090100","positive regulation of transmembrane receptor protein serine/threonine kinase signaling pathway",1,1,FALSE
+"GO:BP","GO:0090304","nucleic acid metabolic process",1,5,FALSE
+"GO:BP","GO:0090335","regulation of brown fat cell differentiation",1,1,FALSE
 "GO:BP","GO:0097009","energy homeostasis",1,1,FALSE
+"GO:BP","GO:0097581","lamellipodium organization",1,1,FALSE
 "GO:BP","GO:0097696","cell surface receptor signaling pathway via STAT",1,1,FALSE
 "GO:BP","GO:0098657","import into cell",1,1,FALSE
 "GO:BP","GO:0098868","bone growth",1,1,FALSE
+"GO:BP","GO:0106070","regulation of adenylate cyclase-activating G protein-coupled receptor signaling pathway",1,1,FALSE
+"GO:BP","GO:0106071","positive regulation of adenylate cyclase-activating G protein-coupled receptor signaling pathway",1,1,FALSE
 "GO:BP","GO:0106106","cold-induced thermogenesis",1,1,FALSE
+"GO:BP","GO:0120031","plasma membrane bounded cell projection assembly",1,1,FALSE
+"GO:BP","GO:0120036","plasma membrane bounded cell projection organization",1,1,FALSE
 "GO:BP","GO:0120161","regulation of cold-induced thermogenesis",1,1,FALSE
 "GO:BP","GO:0120162","positive regulation of cold-induced thermogenesis",1,1,FALSE
-"GO:BP","GO:0140352","export from cell",1,1,FALSE
+"GO:BP","GO:0140013","meiotic nuclear division",1,1,FALSE
+"GO:BP","GO:0140014","mitotic nuclear division",1,1,FALSE
+"GO:BP","GO:0140352","export from cell",1,2,FALSE
+"GO:BP","GO:0140353","lipid export from cell",1,1,FALSE
+"GO:BP","GO:0140448","signaling receptor ligand precursor processing",1,1,FALSE
+"GO:BP","GO:0140527","reciprocal homologous recombination",1,1,FALSE
+"GO:BP","GO:0140667","regulation of oxytocin production",1,1,FALSE
+"GO:BP","GO:0140668","positive regulation of oxytocin production",1,1,FALSE
+"GO:BP","GO:0141124","intracellular signaling cassette",1,2,FALSE
+"GO:BP","GO:0141187","nucleic acid biosynthetic process",1,4,FALSE
+"GO:BP","GO:0141188","nucleic acid catabolic process",1,1,FALSE
 "GO:BP","GO:0150104","transport across blood-brain barrier",1,1,FALSE
+"GO:BP","GO:0170062","nutrient storage",1,1,FALSE
+"GO:BP","GO:1901142","insulin metabolic process",1,1,FALSE
 "GO:BP","GO:1901652","response to peptide",1,1,FALSE
-"GO:BP","GO:1901698","response to nitrogen compound",1,1,FALSE
-"GO:BP","GO:1901700","response to oxygen-containing compound",1,1,FALSE
+"GO:BP","GO:1901698","response to nitrogen compound",1,3,FALSE
+"GO:BP","GO:1901699","cellular response to nitrogen compound",1,1,FALSE
+"GO:BP","GO:1901700","response to oxygen-containing compound",1,3,FALSE
+"GO:BP","GO:1901701","cellular response to oxygen-containing compound",1,1,FALSE
+"GO:BP","GO:1902531","regulation of intracellular signal transduction",1,2,FALSE
+"GO:BP","GO:1902532","negative regulation of intracellular signal transduction",1,1,FALSE
+"GO:BP","GO:1902533","positive regulation of intracellular signal transduction",1,1,FALSE
 "GO:BP","GO:1902652","secondary alcohol metabolic process",1,1,FALSE
+"GO:BP","GO:1902680","positive regulation of RNA biosynthetic process",1,1,FALSE
+"GO:BP","GO:1903046","meiotic cell cycle process",1,1,FALSE
+"GO:BP","GO:1903047","mitotic cell cycle process",1,1,FALSE
 "GO:BP","GO:1903131","mononuclear cell differentiation",1,1,FALSE
+"GO:BP","GO:1903311","regulation of mRNA metabolic process",1,1,FALSE
+"GO:BP","GO:1903313","positive regulation of mRNA metabolic process",1,1,FALSE
+"GO:BP","GO:1903530","regulation of secretion by cell",1,1,FALSE
+"GO:BP","GO:1903555","regulation of tumor necrosis factor superfamily cytokine production",1,1,FALSE
+"GO:BP","GO:1903556","negative regulation of tumor necrosis factor superfamily cytokine production",1,1,FALSE
 "GO:BP","GO:1903998","regulation of eating behavior",1,1,FALSE
-"GO:BP","GO:1990680","response to melanocyte-stimulating hormone",1,1,FALSE
+"GO:BP","GO:1905952","regulation of lipid localization",1,1,FALSE
+"GO:BP","GO:1990680","response to melanocyte-stimulating hormone",1,2,FALSE
 "GO:BP","GO:1990845","adaptive thermogenesis",1,1,FALSE
-"GO:CC","GO:0005575","cellular_component",1,2,FALSE
-"GO:CC","GO:0005576","extracellular region",1,1,FALSE
-"GO:CC","GO:0005622","intracellular anatomical structure",1,1,FALSE
-"GO:CC","GO:0005737","cytoplasm",1,1,FALSE
-"GO:CC","GO:0005886","plasma membrane",1,2,FALSE
+"GO:BP","GO:2000278","regulation of DNA biosynthetic process",1,1,FALSE
+"GO:BP","GO:2000831","regulation of steroid hormone secretion",1,1,FALSE
+"GO:BP","GO:2000846","regulation of corticosteroid hormone secretion",1,1,FALSE
+"GO:BP","GO:2000849","regulation of glucocorticoid secretion",1,1,FALSE
+"GO:BP","GO:2000852","regulation of corticosterone secretion",1,1,FALSE
+"GO:BP","GO:2001141","regulation of RNA biosynthetic process",1,2,FALSE
+"GO:CC","GO:0000151","ubiquitin ligase complex",1,1,FALSE
+"GO:CC","GO:0000785","chromatin",1,2,FALSE
+"GO:CC","GO:0005575","cellular_component",1,8,FALSE
+"GO:CC","GO:0005576","extracellular region",1,3,FALSE
+"GO:CC","GO:0005615","extracellular space",1,2,FALSE
+"GO:CC","GO:0005622","intracellular anatomical structure",1,7,FALSE
+"GO:CC","GO:0005634","nucleus",1,4,FALSE
+"GO:CC","GO:0005654","nucleoplasm",1,1,FALSE
+"GO:CC","GO:0005694","chromosome",1,2,FALSE
+"GO:CC","GO:0005737","cytoplasm",1,6,FALSE
+"GO:CC","GO:0005829","cytosol",1,3,FALSE
+"GO:CC","GO:0005886","plasma membrane",1,3,FALSE
 "GO:CC","GO:0009897","external side of plasma membrane",1,1,FALSE
 "GO:CC","GO:0009925","basal plasma membrane",1,1,FALSE
 "GO:CC","GO:0009986","cell surface",1,1,FALSE
-"GO:CC","GO:0016020","membrane",1,2,FALSE
+"GO:CC","GO:0012505","endomembrane system",1,2,FALSE
+"GO:CC","GO:0016020","membrane",1,4,FALSE
 "GO:CC","GO:0016323","basolateral plasma membrane",1,1,FALSE
-"GO:CC","GO:0032991","protein-containing complex",1,1,FALSE
+"GO:CC","GO:0016604","nuclear body",1,1,FALSE
+"GO:CC","GO:0016607","nuclear speck",1,1,FALSE
+"GO:CC","GO:0030133","transport vesicle",1,1,FALSE
+"GO:CC","GO:0030141","secretory granule",1,2,FALSE
+"GO:CC","GO:0031410","cytoplasmic vesicle",1,2,FALSE
+"GO:CC","GO:0031974","membrane-enclosed lumen",1,3,FALSE
+"GO:CC","GO:0031981","nuclear lumen",1,1,FALSE
+"GO:CC","GO:0031982","vesicle",1,2,FALSE
+"GO:CC","GO:0031983","vesicle lumen",1,2,FALSE
+"GO:CC","GO:0032991","protein-containing complex",1,2,FALSE
+"GO:CC","GO:0034774","secretory granule lumen",1,2,FALSE
+"GO:CC","GO:0035770","ribonucleoprotein granule",1,1,FALSE
+"GO:CC","GO:0042995","cell projection",1,1,FALSE
+"GO:CC","GO:0043005","neuron projection",1,1,FALSE
+"GO:CC","GO:0043226","organelle",1,6,FALSE
+"GO:CC","GO:0043227","membrane-bounded organelle",1,6,FALSE
+"GO:CC","GO:0043228","membraneless organelle",1,3,FALSE
+"GO:CC","GO:0043229","intracellular organelle",1,6,FALSE
+"GO:CC","GO:0043231","intracellular membrane-bounded organelle",1,6,FALSE
+"GO:CC","GO:0043232","intracellular membraneless organelle",1,3,FALSE
+"GO:CC","GO:0043233","organelle lumen",1,3,FALSE
 "GO:CC","GO:0043235","receptor complex",1,1,FALSE
 "GO:CC","GO:0045178","basal part of cell",1,1,FALSE
-"GO:CC","GO:0071944","cell periphery",1,2,FALSE
+"GO:CC","GO:0060205","cytoplasmic vesicle lumen",1,2,FALSE
+"GO:CC","GO:0070013","intracellular organelle lumen",1,3,FALSE
+"GO:CC","GO:0071944","cell periphery",1,3,FALSE
+"GO:CC","GO:0097708","intracellular vesicle",1,2,FALSE
 "GO:CC","GO:0098552","side of membrane",1,1,FALSE
 "GO:CC","GO:0098590","plasma membrane region",1,1,FALSE
-"GO:CC","GO:0110165","cellular anatomical structure",1,2,FALSE
+"GO:CC","GO:0099080","supramolecular complex",1,1,FALSE
+"GO:CC","GO:0099503","secretory vesicle",1,2,FALSE
+"GO:CC","GO:0110165","cellular anatomical structure",1,8,FALSE
+"GO:CC","GO:0120025","plasma membrane bounded cell projection",1,1,FALSE
+"GO:CC","GO:0140168","nuclear ribonucleoprotein granule",1,1,FALSE
+"GO:CC","GO:0140535","intracellular protein-containing complex",1,1,FALSE
+"GO:CC","GO:1902494","catalytic complex",1,1,FALSE
+"GO:CC","GO:1990234","transferase complex",1,1,FALSE
+"GO:MF","GO:0000976","transcription cis-regulatory region binding",1,1,FALSE
+"GO:MF","GO:0000977","RNA polymerase II transcription regulatory region sequence-specific DNA binding",1,1,FALSE
+"GO:MF","GO:0000981","DNA-binding transcription factor activity, RNA polymerase II-specific",1,1,FALSE
+"GO:MF","GO:0001067","transcription regulatory region nucleic acid binding",1,1,FALSE
 "GO:MF","GO:0001653","peptide receptor activity",1,1,FALSE
-"GO:MF","GO:0003674","molecular_function",1,2,FALSE
+"GO:MF","GO:0001664","G protein-coupled receptor binding",1,1,FALSE
+"GO:MF","GO:0003674","molecular_function",1,8,FALSE
+"GO:MF","GO:0003676","nucleic acid binding",1,1,FALSE
+"GO:MF","GO:0003677","DNA binding",1,1,FALSE
+"GO:MF","GO:0003690","double-stranded DNA binding",1,1,FALSE
+"GO:MF","GO:0003700","DNA-binding transcription factor activity",1,1,FALSE
+"GO:MF","GO:0003824","catalytic activity",1,3,FALSE
+"GO:MF","GO:0004175","endopeptidase activity",1,1,FALSE
+"GO:MF","GO:0004252","serine-type endopeptidase activity",1,1,FALSE
+"GO:MF","GO:0004842","ubiquitin-protein transferase activity",1,1,FALSE
 "GO:MF","GO:0004888","transmembrane signaling receptor activity",1,2,FALSE
 "GO:MF","GO:0004896","cytokine receptor activity",1,1,FALSE
 "GO:MF","GO:0004930","G protein-coupled receptor activity",1,1,FALSE
 "GO:MF","GO:0004977","melanocortin receptor activity",1,1,FALSE
 "GO:MF","GO:0004980","melanocyte-stimulating hormone receptor activity",1,1,FALSE
-"GO:MF","GO:0005488","binding",1,2,FALSE
-"GO:MF","GO:0005515","protein binding",1,2,FALSE
+"GO:MF","GO:0005068","transmembrane receptor protein tyrosine kinase adaptor activity",1,1,FALSE
+"GO:MF","GO:0005102","signaling receptor binding",1,2,FALSE
+"GO:MF","GO:0005179","hormone activity",1,1,FALSE
+"GO:MF","GO:0005488","binding",1,8,FALSE
+"GO:MF","GO:0005506","iron ion binding",1,1,FALSE
+"GO:MF","GO:0005515","protein binding",1,8,FALSE
+"GO:MF","GO:0008198","ferrous iron binding",1,1,FALSE
+"GO:MF","GO:0008233","peptidase activity",1,1,FALSE
+"GO:MF","GO:0008236","serine-type peptidase activity",1,1,FALSE
+"GO:MF","GO:0008270","zinc ion binding",1,1,FALSE
 "GO:MF","GO:0008528","G protein-coupled peptide receptor activity",1,1,FALSE
+"GO:MF","GO:0016491","oxidoreductase activity",1,1,FALSE
+"GO:MF","GO:0016597","amino acid binding",1,1,FALSE
+"GO:MF","GO:0016705","oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen",1,1,FALSE
+"GO:MF","GO:0016706","2-oxoglutarate-dependent dioxygenase activity",1,1,FALSE
+"GO:MF","GO:0016740","transferase activity",1,2,FALSE
+"GO:MF","GO:0016746","acyltransferase activity",1,1,FALSE
+"GO:MF","GO:0016755","aminoacyltransferase activity",1,1,FALSE
+"GO:MF","GO:0016787","hydrolase activity",1,1,FALSE
 "GO:MF","GO:0017046","peptide hormone binding",1,1,FALSE
-"GO:MF","GO:0019899","enzyme binding",1,1,FALSE
+"GO:MF","GO:0017171","serine hydrolase activity",1,1,FALSE
+"GO:MF","GO:0019787","ubiquitin-like protein transferase activity",1,1,FALSE
+"GO:MF","GO:0019899","enzyme binding",1,2,FALSE
+"GO:MF","GO:0019900","kinase binding",1,1,FALSE
+"GO:MF","GO:0019901","protein kinase binding",1,1,FALSE
 "GO:MF","GO:0019955","cytokine binding",1,1,FALSE
+"GO:MF","GO:0030159","signaling receptor complex adaptor activity",1,1,FALSE
+"GO:MF","GO:0030545","signaling receptor regulator activity",1,1,FALSE
+"GO:MF","GO:0030546","signaling receptor activator activity",1,1,FALSE
+"GO:MF","GO:0030674","protein-macromolecule adaptor activity",1,1,FALSE
+"GO:MF","GO:0030971","receptor tyrosine kinase binding",1,1,FALSE
+"GO:MF","GO:0031406","carboxylic acid binding",1,1,FALSE
 "GO:MF","GO:0031625","ubiquitin protein ligase binding",1,1,FALSE
+"GO:MF","GO:0031779","melanocortin receptor binding",1,1,FALSE
+"GO:MF","GO:0031781","type 3 melanocortin receptor binding",1,1,FALSE
+"GO:MF","GO:0031782","type 4 melanocortin receptor binding",1,1,FALSE
+"GO:MF","GO:0032451","demethylase activity",1,1,FALSE
+"GO:MF","GO:0035514","DNA demethylase activity",1,1,FALSE
+"GO:MF","GO:0035515","oxidative RNA demethylase activity",1,1,FALSE
+"GO:MF","GO:0035516","broad specificity oxidative DNA demethylase activity",1,1,FALSE
+"GO:MF","GO:0035591","signaling adaptor activity",1,1,FALSE
+"GO:MF","GO:0036094","small molecule binding",1,2,FALSE
 "GO:MF","GO:0038021","leptin receptor activity",1,1,FALSE
 "GO:MF","GO:0038023","signaling receptor activity",1,2,FALSE
 "GO:MF","GO:0042277","peptide binding",1,1,FALSE
 "GO:MF","GO:0042562","hormone binding",1,1,FALSE
-"GO:MF","GO:0042802","identical protein binding",1,1,FALSE
+"GO:MF","GO:0042802","identical protein binding",1,2,FALSE
 "GO:MF","GO:0042923","neuropeptide binding",1,1,FALSE
+"GO:MF","GO:0043167","ion binding",1,2,FALSE
+"GO:MF","GO:0043168","anion binding",1,1,FALSE
+"GO:MF","GO:0043169","cation binding",1,2,FALSE
+"GO:MF","GO:0043177","organic acid binding",1,1,FALSE
+"GO:MF","GO:0043565","sequence-specific DNA binding",1,1,FALSE
 "GO:MF","GO:0044389","ubiquitin-like protein ligase binding",1,1,FALSE
+"GO:MF","GO:0046872","metal ion binding",1,2,FALSE
+"GO:MF","GO:0046914","transition metal ion binding",1,2,FALSE
+"GO:MF","GO:0046982","protein heterodimerization activity",1,1,FALSE
+"GO:MF","GO:0046983","protein dimerization activity",1,1,FALSE
+"GO:MF","GO:0048018","receptor ligand activity",1,1,FALSE
+"GO:MF","GO:0051213","dioxygenase activity",1,1,FALSE
 "GO:MF","GO:0060089","molecular transducer activity",1,2,FALSE
+"GO:MF","GO:0060090","molecular adaptor activity",1,1,FALSE
+"GO:MF","GO:0061630","ubiquitin protein ligase activity",1,1,FALSE
+"GO:MF","GO:0061659","ubiquitin-like protein ligase activity",1,1,FALSE
+"GO:MF","GO:0070728","L-leucine binding",1,1,FALSE
+"GO:MF","GO:0070996","type 1 melanocortin receptor binding",1,1,FALSE
+"GO:MF","GO:0071855","neuropeptide receptor binding",1,1,FALSE
+"GO:MF","GO:0098772","molecular function regulator activity",1,1,FALSE
+"GO:MF","GO:0140096","catalytic activity, acting on a protein",1,2,FALSE
+"GO:MF","GO:0140097","catalytic activity, acting on DNA",1,1,FALSE
+"GO:MF","GO:0140098","catalytic activity, acting on RNA",1,1,FALSE
+"GO:MF","GO:0140101","catalytic activity, acting on a tRNA",1,1,FALSE
+"GO:MF","GO:0140110","transcription regulator activity",1,1,FALSE
 "GO:MF","GO:0140375","immune receptor activity",1,1,FALSE
-"KEGG","KEGG:00000","KEGG root term",1,2,FALSE
+"GO:MF","GO:0140640","catalytic activity, acting on a nucleic acid",1,1,FALSE
+"GO:MF","GO:0140677","molecular function activator activity",1,1,FALSE
+"GO:MF","GO:0140852","histone ubiquitin ligase activity",1,1,FALSE
+"GO:MF","GO:0140993","histone modifying activity",1,1,FALSE
+"GO:MF","GO:0141053","histone H2A ubiquitin ligase activity",1,1,FALSE
+"GO:MF","GO:1990782","protein tyrosine kinase binding",1,1,FALSE
+"GO:MF","GO:1990837","sequence-specific double-stranded DNA binding",1,1,FALSE
+"GO:MF","GO:1990931","mRNA N6-methyladenosine dioxygenase activity",1,1,FALSE
+"GO:MF","GO:1990984","tRNA demethylase activity",1,1,FALSE
+"KEGG","KEGG:00000","KEGG root term",1,4,FALSE
+"KEGG","KEGG:04024","cAMP signaling pathway",1,1,FALSE
 "KEGG","KEGG:04060","Cytokine-cytokine receptor interaction",1,1,FALSE
-"KEGG","KEGG:04080","Neuroactive ligand-receptor interaction",1,2,FALSE
-"KEGG","KEGG:04081","Hormone signaling",1,2,FALSE
-"KEGG","KEGG:04082","Neuroactive ligand signaling",1,1,FALSE
+"KEGG","KEGG:04080","Neuroactive ligand-receptor interaction",1,3,FALSE
+"KEGG","KEGG:04081","Hormone signaling",1,3,FALSE
+"KEGG","KEGG:04082","Neuroactive ligand signaling",1,2,FALSE
 "KEGG","KEGG:04152","AMPK signaling pathway",1,1,FALSE
 "KEGG","KEGG:04630","JAK-STAT signaling pathway",1,1,FALSE
-"KEGG","KEGG:04920","Adipocytokine signaling pathway",1,1,FALSE
+"KEGG","KEGG:04722","Neurotrophin signaling pathway",1,1,FALSE
+"KEGG","KEGG:04915","Estrogen signaling pathway",1,1,FALSE
+"KEGG","KEGG:04916","Melanogenesis",1,1,FALSE
+"KEGG","KEGG:04920","Adipocytokine signaling pathway",1,2,FALSE
+"KEGG","KEGG:04925","Aldosterone synthesis and secretion",1,1,FALSE
+"KEGG","KEGG:04927","Cortisol synthesis and secretion",1,1,FALSE
 "KEGG","KEGG:04932","Non-alcoholic fatty liver disease",1,1,FALSE
-"REAC","REAC:R-HSA-373076","Class A/1 (Rhodopsin-like receptors)",1,1,FALSE
-"REAC","REAC:R-HSA-1266738","Developmental Biology",1,1,FALSE
-"REAC","REAC:R-HSA-418555","G alpha (s) signalling events",1,1,FALSE
-"REAC","REAC:R-HSA-388396","GPCR downstream signalling",1,1,FALSE
-"REAC","REAC:R-HSA-500792","GPCR ligand binding",1,1,FALSE
-"REAC","REAC:R-HSA-9730414","MITF-M-regulated melanocyte development",1,1,FALSE
-"REAC","REAC:R-HSA-375276","Peptide ligand-binding receptors",1,1,FALSE
-"REAC","REAC:R-HSA-162582","Signal Transduction",1,1,FALSE
-"REAC","REAC:R-HSA-372790","Signaling by GPCR",1,1,FALSE
-"REAC","REAC:R-HSA-9856649","Transcriptional and post-translational regulation of MITF-M expression and activity",1,1,FALSE
-"REAC","REAC:0000000","REACTOME root term",1,1,FALSE
+"KEGG","KEGG:04934","Cushing syndrome",1,1,FALSE
+"REAC","REAC:R-HSA-1280218","Adaptive Immune System",1,1,FALSE
+"REAC","REAC:R-HSA-193048","Androgen biosynthesis",1,1,FALSE
+"REAC","REAC:R-HSA-983168","Antigen processing: Ubiquitination & Proteasome degradation",1,1,FALSE
+"REAC","REAC:R-HSA-211859","Biological oxidations",1,1,FALSE
+"REAC","REAC:R-HSA-373076","Class A/1 (Rhodopsin-like receptors)",1,2,FALSE
+"REAC","REAC:R-HSA-983169","Class I MHC mediated antigen processing & presentation",1,1,FALSE
+"REAC","REAC:R-HSA-211897","Cytochrome P450 - arranged by substrate type",1,1,FALSE
+"REAC","REAC:R-HSA-1280215","Cytokine Signaling in Immune system",1,1,FALSE
+"REAC","REAC:R-HSA-73942","DNA Damage Reversal",1,1,FALSE
+"REAC","REAC:R-HSA-73894","DNA Repair",1,1,FALSE
+"REAC","REAC:R-HSA-5579031","Defective ACTH causes obesity and POMCD",1,1,FALSE
+"REAC","REAC:R-HSA-1266738","Developmental Biology",1,2,FALSE
+"REAC","REAC:R-HSA-1643685","Disease",1,1,FALSE
+"REAC","REAC:R-HSA-5668914","Diseases of metabolism",1,1,FALSE
+"REAC","REAC:R-HSA-211976","Endogenous sterols",1,1,FALSE
+"REAC","REAC:R-HSA-9614085","FOXO-mediated transcription",1,1,FALSE
+"REAC","REAC:R-HSA-9615017","FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",1,1,FALSE
+"REAC","REAC:R-HSA-983231","Factors involved in megakaryocyte development and platelet production",1,1,FALSE
+"REAC","REAC:R-HSA-418594","G alpha (i) signalling events",1,1,FALSE
+"REAC","REAC:R-HSA-418555","G alpha (s) signalling events",1,2,FALSE
+"REAC","REAC:R-HSA-202040","G-protein activation",1,1,FALSE
+"REAC","REAC:R-HSA-388396","GPCR downstream signalling",1,2,FALSE
+"REAC","REAC:R-HSA-500792","GPCR ligand binding",1,2,FALSE
+"REAC","REAC:R-HSA-74160","Gene expression (Transcription)",1,1,FALSE
+"REAC","REAC:R-HSA-212436","Generic Transcription Pathway",1,1,FALSE
+"REAC","REAC:R-HSA-194002","Glucocorticoid biosynthesis",1,1,FALSE
+"REAC","REAC:R-HSA-109582","Hemostasis",1,1,FALSE
+"REAC","REAC:R-HSA-168256","Immune System",1,2,FALSE
+"REAC","REAC:R-HSA-400508","Incretin synthesis, secretion, and inactivation",1,1,FALSE
+"REAC","REAC:R-HSA-264876","Insulin processing",1,1,FALSE
+"REAC","REAC:R-HSA-6785807","Interleukin-4 and Interleukin-13 signaling",1,1,FALSE
+"REAC","REAC:R-HSA-9730414","MITF-M-regulated melanocyte development",1,2,FALSE
+"REAC","REAC:R-HSA-1430728","Metabolism",1,1,FALSE
+"REAC","REAC:R-HSA-556833","Metabolism of lipids",1,1,FALSE
+"REAC","REAC:R-HSA-392499","Metabolism of proteins",1,2,FALSE
+"REAC","REAC:R-HSA-196071","Metabolism of steroid hormones",1,1,FALSE
+"REAC","REAC:R-HSA-8957322","Metabolism of steroids",1,1,FALSE
+"REAC","REAC:R-HSA-111885","Opioid Signalling",1,1,FALSE
+"REAC","REAC:R-HSA-209952","Peptide hormone biosynthesis",1,2,FALSE
+"REAC","REAC:R-HSA-2980736","Peptide hormone metabolism",1,2,FALSE
+"REAC","REAC:R-HSA-375276","Peptide ligand-binding receptors",1,2,FALSE
+"REAC","REAC:R-HSA-211945","Phase I - Functionalization of compounds",1,1,FALSE
+"REAC","REAC:R-HSA-73857","RNA Polymerase II Transcription",1,1,FALSE
+"REAC","REAC:R-HSA-73943","Reversal of alkylation damage by DNA dioxygenases",1,1,FALSE
+"REAC","REAC:R-HSA-162582","Signal Transduction",1,2,FALSE
+"REAC","REAC:R-HSA-372790","Signaling by GPCR",1,2,FALSE
+"REAC","REAC:R-HSA-449147","Signaling by Interleukins",1,1,FALSE
+"REAC","REAC:R-HSA-422085","Synthesis, secretion, and deacylation of Ghrelin",1,1,FALSE
+"REAC","REAC:R-HSA-381771","Synthesis, secretion, and inactivation of Glucagon-like Peptide-1 (GLP-1)",1,1,FALSE
+"REAC","REAC:R-HSA-400511","Synthesis, secretion, and inactivation of Glucose-dependent Insulinotropic Polypeptide (GIP)",1,1,FALSE
+"REAC","REAC:R-HSA-9856649","Transcriptional and post-translational regulation of MITF-M expression and activity",1,2,FALSE
+"REAC","REAC:0000000","REACTOME root term",1,6,FALSE
