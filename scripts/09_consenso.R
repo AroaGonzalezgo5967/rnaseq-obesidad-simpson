@@ -293,7 +293,7 @@ grafica_consenso <- ggplot(datos_grafica,
                            aes(x = gen, y = logFC, fill = metodo)) +
   geom_col(position = "dodge") +
   geom_hline(yintercept = 0) +
-  geom_hline(yintercept = c(-1, 1), linetype = "dashed") +
+  geom_hline(yintercept = c(-0.58, 0.58), linetype = "dashed") +
   labs(title = "Comparación de los genes de consenso",
        x = "Gen",
        y = "Log2 Fold Change",
@@ -364,8 +364,17 @@ list.files("results/deg")
 list.files("results/figures")
 list.files("scripts")
 
-# Figura del enriquecimiento funcional (fondo = genoma)
+# Figura del enriquecimiento (fondo = genoma) con el nombre de cada término
 if (!is.null(enriquecimiento_genoma)) {
-  p_enr <- gostplot(enriquecimiento_genoma, capped = TRUE, interactive = FALSE)
-  ggsave("results/figures/fig_enriquecimiento.png", p_enr, width = 9, height = 6, dpi = 300)
+  enr <- enriquecimiento_genoma$result
+  enr <- enr[order(enr$p_value), ]
+  enr$termino <- make.unique(paste0(enr$term_name, " (", enr$source, ")"))
+  enr$termino <- factor(enr$termino, levels = rev(enr$termino))
+  p_enr <- ggplot(enr, aes(x = -log10(p_value), y = termino, size = intersection_size)) +
+    geom_point(colour = "#0072B2") +
+    labs(title = "Enriquecimiento funcional de los 8 genes diferenciales",
+         subtitle = "g:Profiler (GO, KEGG y Reactome); fondo: genoma humano",
+         x = "-log10(p ajustado)", y = NULL, size = "N.º de genes") +
+    theme_bw(base_size = 14)
+  ggsave("results/figures/fig_enriquecimiento.png", p_enr, width = 10, height = 5, dpi = 300)
 }
