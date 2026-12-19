@@ -13,7 +13,7 @@ library(gprofiler2)
 # diferencialmente expresados.
 
 umbral_padj <- 0.05
-umbral_lfc <- 1
+umbral_lfc  <- 0.58
 # Importo la tabla de metadatos de las cinco muestras.
 
 meta <- read.delim("data/metadata/samples.tsv")
@@ -88,7 +88,7 @@ txi_edger <- tximport(
   files,
   type = "salmon",
   tx2gene = tx2gene,
-  countsFromAbundance = "lengthScaledTPM"
+  countsFromAbundance = "no"
 )
 
 # Compruebo las dimensiones de los conteos obtenidos.
@@ -363,3 +363,9 @@ list.files("scripts")
 list.files("results/deg")
 list.files("results/figures")
 list.files("scripts")
+
+# Figura del enriquecimiento funcional (fondo = genoma)
+if (!is.null(enriquecimiento_genoma)) {
+  p_enr <- gostplot(enriquecimiento_genoma, capped = TRUE, interactive = FALSE)
+  ggsave("results/figures/fig_enriquecimiento.png", p_enr, width = 9, height = 6, dpi = 300)
+}
