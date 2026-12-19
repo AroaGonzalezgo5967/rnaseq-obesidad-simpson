@@ -60,8 +60,8 @@ pheatmap(m, scale = "row", annotation_col = anot, annotation_colors = anot_col,
 
 # 4. Heatmap con los 37 genes
 m_all <- expr[apply(expr, 1, sd) > 0, , drop = FALSE]
-pheatmap(m_all, scale = "row", annotation_col = anot, annotation_colors = anot_col,
-         main = "Todos los genes: agrupamiento de muestras", fontsize = 12, fontsize_row = 9,
+pheatmap(m_all, scale = "none", annotation_col = anot, annotation_colors = anot_col,
+         main = "Todos los genes: log2(conteos normalizados + 1)", fontsize = 12, fontsize_row = 9,
          cellwidth = 50, filename = "results/figures/fig_heatmap_todos.png", width = 8, height = 10)
 
 # 5. Tabla de expresión por persona y gen (conteos normalizados dentro de cada celda)
