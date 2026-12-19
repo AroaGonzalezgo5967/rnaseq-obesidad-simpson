@@ -7,7 +7,7 @@
 suppressPackageStartupMessages(library(DESeq2))
 
 umbral_padj <- 0.05
-umbral_lfc  <- 1
+umbral_lfc  <- 0.58
 
 meta <- read.delim("data/metadata/samples.tsv")
 rownames(meta) <- meta$sample
@@ -17,7 +17,8 @@ txi <- readRDS("results/counts/txi_salmon.rds")
 stopifnot(identical(colnames(txi$counts), rownames(meta)))
 
 # El sexo no entra en el diseño: coincide al 100 % con el grupo
-dds <- DESeqDataSetFromTximport(txi, colData = meta, design = ~ condition)
+# Conteos por gen sin corrección por longitud de isoformas: esa longitud variaba mucho entre muestras y añadía ruido
+dds <- DESeqDataSetFromMatrix(countData = round(txi$counts), colData = meta, design = ~ condition)
 dds <- dds[rowSums(counts(dds)) >= 10, ]
 
 # Con datos simulados casi sin variabilidad entre réplicas, DESeq() puede fallar al ajustar

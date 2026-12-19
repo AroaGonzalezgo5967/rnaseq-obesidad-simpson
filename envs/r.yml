@@ -1,0 +1,14 @@
+name: rnaseq-r
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-edger
+  - bioconductor-enhancedvolcano
+  - r-pheatmap
+  - r-ggplot2
+  - r-ggrepel
+  - r-gprofiler2

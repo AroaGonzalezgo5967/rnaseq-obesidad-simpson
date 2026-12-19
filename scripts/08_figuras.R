@@ -43,11 +43,11 @@ vol <- tabla
 rownames(vol) <- vol$gen
 vol$padj[is.na(vol$padj)] <- 1
 p2 <- EnhancedVolcano(vol, lab = vol$gen, x = "log2FoldChange", y = "padj",
-                      pCutoff = 0.05, FCcutoff = 1,
-                      title = "Obeso2 frente a Obeso1", subtitle = "DESeq2 (Salmon + tximport)",
+                      pCutoff = 0.05, FCcutoff = 0.58,
+                      title = "Obeso2 frente a Obeso1", subtitle = "DESeq2 (conteos por gen de Salmon)",
                       xlab = "log2 fold change (Obeso2 / Obeso1)", ylab = "-log10(p ajustado)",
                       legendLabels = c("Sin cambio", "Solo log2FC", "Solo p ajustado", "p ajustado y log2FC"),
-                      caption = paste0("Umbrales: p ajustado < 0,05 y |log2FC| > 1. Genes analizados: ", nrow(vol)),
+                      caption = paste0("Umbrales: p ajustado < 0,05 y |log2FC| > 0,58. Genes analizados: ", nrow(vol)),
                       labSize = 5, drawConnectors = TRUE)
 ggsave("results/figures/fig_volcano.png", p2, width = 9, height = 8, dpi = 300)
 
