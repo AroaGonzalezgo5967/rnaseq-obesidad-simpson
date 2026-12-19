@@ -56,13 +56,13 @@ m <- expr[genes_hm, , drop = FALSE]
 m <- m[apply(m, 1, sd) > 0, , drop = FALSE]  # scale = "row" falla con genes sin variación
 pheatmap(m, scale = "row", annotation_col = anot, annotation_colors = anot_col,
          main = "Genes diferenciales: expresión relativa (z-score)", fontsize = 14,
-         filename = "results/figures/fig_heatmap_deg.png", width = 8, height = 7)
+         cellwidth = 50, filename = "results/figures/fig_heatmap_deg.png", width = 11, height = 7)
 
-# 4. Heatmap de los 37 genes: ¿se agrupan las muestras por grupo?
+# 4. Heatmap con los 37 genes
 m_all <- expr[apply(expr, 1, sd) > 0, , drop = FALSE]
 pheatmap(m_all, scale = "row", annotation_col = anot, annotation_colors = anot_col,
          main = "Todos los genes: agrupamiento de muestras", fontsize = 12, fontsize_row = 9,
-         filename = "results/figures/fig_heatmap_todos.png", width = 8, height = 10)
+         cellwidth = 50, filename = "results/figures/fig_heatmap_todos.png", width = 8, height = 10)
 
 # 5. Tabla de expresión por persona y gen (conteos normalizados dentro de cada celda)
 norm <- counts(dds, normalized = TRUE)[genes_hm, , drop = FALSE]
@@ -72,7 +72,7 @@ pheatmap(log2(norm + 1), cluster_cols = FALSE,
          color = colorRampPalette(c("white", "#2166AC"))(50),
          annotation_col = anot, annotation_colors = anot_col,
          main = "Expresión por persona y gen (conteos normalizados)", fontsize = 14,
-         filename = "results/figures/fig_tabla_expresion.png", width = 8, height = 7)
+         cellwidth = 50, filename = "results/figures/fig_tabla_expresion.png", width = 11, height = 7)
 
 # 6. MA-plot (sirve para comprobar que la normalización es correcta)
 res <- results(dds, contrast = c("condition", "Obeso2", "Obeso1"))

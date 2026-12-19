@@ -14,7 +14,7 @@ files <- file.path("results/salmon", meta$sample, "quant.sf")
 names(files) <- meta$sample
 stopifnot(all(file.exists(files)))
 
-# La línea clave: con tx2gene, tximport suma los tránscritos de cada gen
+# tx2gene: suma los tránscritos de cada gen
 txi <- tximport(files, type = "salmon", tx2gene = tx2gene)
 
 dir.create("results/counts", showWarnings = FALSE, recursive = TRUE)

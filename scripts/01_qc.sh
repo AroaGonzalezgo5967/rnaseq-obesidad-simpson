@@ -1,4 +1,3 @@
-
 #!/bin/bash
 # 01_qc.sh - Control de calidad de las lecturas crudas con FastQC y resumen con MultiQC
 # Entrada: data/raw/*.fastq.gz
