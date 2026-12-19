@@ -58,7 +58,7 @@ pheatmap(m, scale = "row", annotation_col = anot, annotation_colors = anot_col,
          main = "Genes diferenciales: expresión relativa (z-score)", fontsize = 14,
          filename = "results/figures/fig_heatmap_deg.png", width = 8, height = 7)
 
-# 4. Heatmap de los 37 genes: ¿se agrupan las muestras por grupo?
+# 4. Heatmap con los 37 genes
 m_all <- expr[apply(expr, 1, sd) > 0, , drop = FALSE]
 pheatmap(m_all, scale = "row", annotation_col = anot, annotation_colors = anot_col,
          main = "Todos los genes: agrupamiento de muestras", fontsize = 12, fontsize_row = 9,

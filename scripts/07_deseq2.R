@@ -17,7 +17,7 @@ txi <- readRDS("results/counts/txi_salmon.rds")
 stopifnot(identical(colnames(txi$counts), rownames(meta)))
 
 # El sexo no entra en el diseño: coincide al 100 % con el grupo
-# Conteos por gen sin corrección por longitud de isoformas: esa longitud variaba mucho entre muestras y añadía ruido
+# conteos por gen sin corregir por longitud (la longitud media metía ruido)
 dds <- DESeqDataSetFromMatrix(countData = round(txi$counts), colData = meta, design = ~ condition)
 dds <- dds[rowSums(counts(dds)) >= 10, ]
 
